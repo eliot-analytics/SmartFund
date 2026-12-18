@@ -1,0 +1,2402 @@
+[
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-01",
+    "opening_aum_chf": 500000000,
+    "subscriptions_chf": 6000000,
+    "redemptions_chf": 16000000,
+    "market_pnl_chf": 25000000,
+    "reported_closing_aum_chf": 515000000
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-02",
+    "opening_aum_chf": 515000000,
+    "subscriptions_chf": 15747192,
+    "redemptions_chf": 3090222,
+    "market_pnl_chf": -618000,
+    "reported_closing_aum_chf": 527038970
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-03",
+    "opening_aum_chf": 527038970,
+    "subscriptions_chf": 18161156,
+    "redemptions_chf": 16901075,
+    "market_pnl_chf": 17392286,
+    "reported_closing_aum_chf": 545691337
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-04",
+    "opening_aum_chf": 545691337,
+    "subscriptions_chf": 22202643,
+    "redemptions_chf": 4626127,
+    "market_pnl_chf": -3055871,
+    "reported_closing_aum_chf": 560211982
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-05",
+    "opening_aum_chf": 560211982,
+    "subscriptions_chf": 7700404,
+    "redemptions_chf": 14125303,
+    "market_pnl_chf": 4705781,
+    "reported_closing_aum_chf": 558492864
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-06",
+    "opening_aum_chf": 558492864,
+    "subscriptions_chf": 3385270,
+    "redemptions_chf": 7234441,
+    "market_pnl_chf": -15358554,
+    "reported_closing_aum_chf": 539285139
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-07",
+    "opening_aum_chf": 539285139,
+    "subscriptions_chf": 7451640,
+    "redemptions_chf": 15407715,
+    "market_pnl_chf": -21086049,
+    "reported_closing_aum_chf": 510243015
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-08",
+    "opening_aum_chf": 510243015,
+    "subscriptions_chf": 19071465,
+    "redemptions_chf": 2683853,
+    "market_pnl_chf": 13164270,
+    "reported_closing_aum_chf": 539794897
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-09",
+    "opening_aum_chf": 539794897,
+    "subscriptions_chf": 10045594,
+    "redemptions_chf": 6056056,
+    "market_pnl_chf": -31038207,
+    "reported_closing_aum_chf": 512746228
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-10",
+    "opening_aum_chf": 512746228,
+    "subscriptions_chf": 22196027,
+    "redemptions_chf": 9467234,
+    "market_pnl_chf": 9896002,
+    "reported_closing_aum_chf": 535371023
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-11",
+    "opening_aum_chf": 535371023,
+    "subscriptions_chf": 20825812,
+    "redemptions_chf": 15605552,
+    "market_pnl_chf": 7441657,
+    "reported_closing_aum_chf": 548032940
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2024-12",
+    "opening_aum_chf": 548032940,
+    "subscriptions_chf": 20433480,
+    "redemptions_chf": 18736847,
+    "market_pnl_chf": -58365508,
+    "reported_closing_aum_chf": 491364065
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-01",
+    "opening_aum_chf": 491364065,
+    "subscriptions_chf": 9896748,
+    "redemptions_chf": 13306937,
+    "market_pnl_chf": -10810009,
+    "reported_closing_aum_chf": 477143867
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-02",
+    "opening_aum_chf": 477143867,
+    "subscriptions_chf": 18215533,
+    "redemptions_chf": 14190636,
+    "market_pnl_chf": 18656325,
+    "reported_closing_aum_chf": 499825089
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-03",
+    "opening_aum_chf": 499825089,
+    "subscriptions_chf": 16585633,
+    "redemptions_chf": 3415293,
+    "market_pnl_chf": -19293248,
+    "reported_closing_aum_chf": 493702181
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-04",
+    "opening_aum_chf": 493702181,
+    "subscriptions_chf": 6969066,
+    "redemptions_chf": 8183370,
+    "market_pnl_chf": 14959176,
+    "reported_closing_aum_chf": 507447053
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-05",
+    "opening_aum_chf": 507447053,
+    "subscriptions_chf": 4587350,
+    "redemptions_chf": 8179511,
+    "market_pnl_chf": 9235536,
+    "reported_closing_aum_chf": 513090428
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-06",
+    "opening_aum_chf": 513090428,
+    "subscriptions_chf": 15611996,
+    "redemptions_chf": 10053128,
+    "market_pnl_chf": -8312065,
+    "reported_closing_aum_chf": 510337231
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-07",
+    "opening_aum_chf": 510337231,
+    "subscriptions_chf": 8001635,
+    "redemptions_chf": 21672075,
+    "market_pnl_chf": 12503262,
+    "reported_closing_aum_chf": 509170053
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-08",
+    "opening_aum_chf": 509170053,
+    "subscriptions_chf": 15744259,
+    "redemptions_chf": 14951901,
+    "market_pnl_chf": 18228288,
+    "reported_closing_aum_chf": 528190699
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-09",
+    "opening_aum_chf": 528190699,
+    "subscriptions_chf": 6093261,
+    "redemptions_chf": 10657947,
+    "market_pnl_chf": 33381652,
+    "reported_closing_aum_chf": 557007665
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-10",
+    "opening_aum_chf": 557007665,
+    "subscriptions_chf": 24831922,
+    "redemptions_chf": 17044429,
+    "market_pnl_chf": -31359532,
+    "reported_closing_aum_chf": 533435626
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-11",
+    "opening_aum_chf": 533435626,
+    "subscriptions_chf": 20651468,
+    "redemptions_chf": 19225018,
+    "market_pnl_chf": -10028590,
+    "reported_closing_aum_chf": 524833486
+  },
+  {
+    "fund_id": "F01",
+    "fund_name": "Alpine Equity",
+    "month": "2025-12",
+    "opening_aum_chf": 524833486,
+    "subscriptions_chf": 7432651,
+    "redemptions_chf": 3298059,
+    "market_pnl_chf": -5143368,
+    "reported_closing_aum_chf": 523824710
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-01",
+    "opening_aum_chf": 300000000,
+    "subscriptions_chf": 4031794,
+    "redemptions_chf": 12814917,
+    "market_pnl_chf": 3210000,
+    "reported_closing_aum_chf": 294426877
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-02",
+    "opening_aum_chf": 294426877,
+    "subscriptions_chf": 11793182,
+    "redemptions_chf": 5178119,
+    "market_pnl_chf": -618296,
+    "reported_closing_aum_chf": 300423644
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-03",
+    "opening_aum_chf": 300423644,
+    "subscriptions_chf": 12492187,
+    "redemptions_chf": 7016116,
+    "market_pnl_chf": -1442033,
+    "reported_closing_aum_chf": 304457682
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-04",
+    "opening_aum_chf": 304457682,
+    "subscriptions_chf": 4748080,
+    "redemptions_chf": 4525794,
+    "market_pnl_chf": -1126493,
+    "reported_closing_aum_chf": 303553475
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-05",
+    "opening_aum_chf": 303553475,
+    "subscriptions_chf": 8615892,
+    "redemptions_chf": 12419258,
+    "market_pnl_chf": 182132,
+    "reported_closing_aum_chf": 299932241
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-06",
+    "opening_aum_chf": 299932241,
+    "subscriptions_chf": 6291385,
+    "redemptions_chf": 4130916,
+    "market_pnl_chf": 4618957,
+    "reported_closing_aum_chf": 306711667
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-07",
+    "opening_aum_chf": 306711667,
+    "subscriptions_chf": 2648877,
+    "redemptions_chf": 2111604,
+    "market_pnl_chf": 1012149,
+    "reported_closing_aum_chf": 308261089
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-08",
+    "opening_aum_chf": 308261089,
+    "subscriptions_chf": 2893328,
+    "redemptions_chf": 9277993,
+    "market_pnl_chf": 1911219,
+    "reported_closing_aum_chf": 303787643
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-09",
+    "opening_aum_chf": 303787643,
+    "subscriptions_chf": 2290895,
+    "redemptions_chf": 6156187,
+    "market_pnl_chf": -2004998,
+    "reported_closing_aum_chf": 297917353
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-10",
+    "opening_aum_chf": 297917353,
+    "subscriptions_chf": 13360061,
+    "redemptions_chf": 7794881,
+    "market_pnl_chf": 6852099,
+    "reported_closing_aum_chf": 310334632
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-11",
+    "opening_aum_chf": 310334632,
+    "subscriptions_chf": 1694192,
+    "redemptions_chf": 10498271,
+    "market_pnl_chf": -31033,
+    "reported_closing_aum_chf": 301499520
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2024-12",
+    "opening_aum_chf": 301499520,
+    "subscriptions_chf": 9728912,
+    "redemptions_chf": 7983349,
+    "market_pnl_chf": 602999,
+    "reported_closing_aum_chf": 303848082
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-01",
+    "opening_aum_chf": 303848082,
+    "subscriptions_chf": 2875037,
+    "redemptions_chf": 6803344,
+    "market_pnl_chf": 5378111,
+    "reported_closing_aum_chf": 305297886
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-02",
+    "opening_aum_chf": 305297886,
+    "subscriptions_chf": 7067325,
+    "redemptions_chf": 13174409,
+    "market_pnl_chf": 2778211,
+    "reported_closing_aum_chf": 301969013
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-03",
+    "opening_aum_chf": 301969013,
+    "subscriptions_chf": 7556305,
+    "redemptions_chf": 3667738,
+    "market_pnl_chf": -603938,
+    "reported_closing_aum_chf": 305253642
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-04",
+    "opening_aum_chf": 305253642,
+    "subscriptions_chf": 12669587,
+    "redemptions_chf": 12155427,
+    "market_pnl_chf": -244203,
+    "reported_closing_aum_chf": 305523599
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-05",
+    "opening_aum_chf": 305523599,
+    "subscriptions_chf": 8969809,
+    "redemptions_chf": 3395458,
+    "market_pnl_chf": 5224454,
+    "reported_closing_aum_chf": 316322404
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-06",
+    "opening_aum_chf": 316322404,
+    "subscriptions_chf": 11229582,
+    "redemptions_chf": 8406319,
+    "market_pnl_chf": 1803038,
+    "reported_closing_aum_chf": 320948705
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-07",
+    "opening_aum_chf": 320948705,
+    "subscriptions_chf": 1612085,
+    "redemptions_chf": 5766242,
+    "market_pnl_chf": -2760159,
+    "reported_closing_aum_chf": 314034389
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-08",
+    "opening_aum_chf": 314034389,
+    "subscriptions_chf": 1814827,
+    "redemptions_chf": 13240929,
+    "market_pnl_chf": 5401391,
+    "reported_closing_aum_chf": 308009678
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-09",
+    "opening_aum_chf": 308009678,
+    "subscriptions_chf": 5328741,
+    "redemptions_chf": 2253709,
+    "market_pnl_chf": -2926092,
+    "reported_closing_aum_chf": 308158618
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-10",
+    "opening_aum_chf": 308158618,
+    "subscriptions_chf": 12363442,
+    "redemptions_chf": 13213218,
+    "market_pnl_chf": 4129325,
+    "reported_closing_aum_chf": 311438167
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-11",
+    "opening_aum_chf": 311438167,
+    "subscriptions_chf": 2419408,
+    "redemptions_chf": 11032413,
+    "market_pnl_chf": 2927519,
+    "reported_closing_aum_chf": 305752681
+  },
+  {
+    "fund_id": "F02",
+    "fund_name": "Lake Bonds",
+    "month": "2025-12",
+    "opening_aum_chf": 305752681,
+    "subscriptions_chf": 10895001,
+    "redemptions_chf": 3099005,
+    "market_pnl_chf": -2751774,
+    "reported_closing_aum_chf": 310796903
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-01",
+    "opening_aum_chf": 200000000,
+    "subscriptions_chf": 3120453,
+    "redemptions_chf": 7979464,
+    "market_pnl_chf": 1580000,
+    "reported_closing_aum_chf": 196720989
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-02",
+    "opening_aum_chf": 196720989,
+    "subscriptions_chf": 4313210,
+    "redemptions_chf": 2650211,
+    "market_pnl_chf": -6255727,
+    "reported_closing_aum_chf": 192128261
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-03",
+    "opening_aum_chf": 192128261,
+    "subscriptions_chf": 2506513,
+    "redemptions_chf": 3356222,
+    "market_pnl_chf": -1037493,
+    "reported_closing_aum_chf": 190241059
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-04",
+    "opening_aum_chf": 190241059,
+    "subscriptions_chf": 8523936,
+    "redemptions_chf": 5896545,
+    "market_pnl_chf": -4109207,
+    "reported_closing_aum_chf": 188759243
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-05",
+    "opening_aum_chf": 188759243,
+    "subscriptions_chf": 1857423,
+    "redemptions_chf": 2640344,
+    "market_pnl_chf": 2604878,
+    "reported_closing_aum_chf": 190581200
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-06",
+    "opening_aum_chf": 190581200,
+    "subscriptions_chf": 3530216,
+    "redemptions_chf": 5437729,
+    "market_pnl_chf": 1048197,
+    "reported_closing_aum_chf": 189721884
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-07",
+    "opening_aum_chf": 189721884,
+    "subscriptions_chf": 1487367,
+    "redemptions_chf": 5737971,
+    "market_pnl_chf": 3642660,
+    "reported_closing_aum_chf": 189113940
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-08",
+    "opening_aum_chf": 189113940,
+    "subscriptions_chf": 2677413,
+    "redemptions_chf": 7794672,
+    "market_pnl_chf": 1702025,
+    "reported_closing_aum_chf": 185698706
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-09",
+    "opening_aum_chf": 185698706,
+    "subscriptions_chf": 2696380,
+    "redemptions_chf": 5897626,
+    "market_pnl_chf": -594236,
+    "reported_closing_aum_chf": 181903224
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-10",
+    "opening_aum_chf": 181903224,
+    "subscriptions_chf": 2468331,
+    "redemptions_chf": 1872234,
+    "market_pnl_chf": 5529858,
+    "reported_closing_aum_chf": 188029179
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-11",
+    "opening_aum_chf": 188029179,
+    "subscriptions_chf": 4495184,
+    "redemptions_chf": 6841400,
+    "market_pnl_chf": -1504233,
+    "reported_closing_aum_chf": 184178730
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2024-12",
+    "opening_aum_chf": 184178730,
+    "subscriptions_chf": 6869845,
+    "redemptions_chf": 2323672,
+    "market_pnl_chf": 4254529,
+    "reported_closing_aum_chf": 192979432
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-01",
+    "opening_aum_chf": 192979432,
+    "subscriptions_chf": 4234576,
+    "redemptions_chf": 4569943,
+    "market_pnl_chf": 3319246,
+    "reported_closing_aum_chf": 195963311
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-02",
+    "opening_aum_chf": 195963311,
+    "subscriptions_chf": 6694701,
+    "redemptions_chf": 6258006,
+    "market_pnl_chf": 2684697,
+    "reported_closing_aum_chf": 199084703
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-03",
+    "opening_aum_chf": 199084703,
+    "subscriptions_chf": 4201653,
+    "redemptions_chf": 3697422,
+    "market_pnl_chf": 497712,
+    "reported_closing_aum_chf": 200086646
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-04",
+    "opening_aum_chf": 200086646,
+    "subscriptions_chf": 7896800,
+    "redemptions_chf": 2990546,
+    "market_pnl_chf": 2501083,
+    "reported_closing_aum_chf": 207493983
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-05",
+    "opening_aum_chf": 207493983,
+    "subscriptions_chf": 4538986,
+    "redemptions_chf": 3349328,
+    "market_pnl_chf": 5457092,
+    "reported_closing_aum_chf": 214140733
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-06",
+    "opening_aum_chf": 214140733,
+    "subscriptions_chf": 3210453,
+    "redemptions_chf": 8979055,
+    "market_pnl_chf": -8223004,
+    "reported_closing_aum_chf": 200149127
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-07",
+    "opening_aum_chf": 200149127,
+    "subscriptions_chf": 5406631,
+    "redemptions_chf": 1405754,
+    "market_pnl_chf": 3822848,
+    "reported_closing_aum_chf": 207972852
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-08",
+    "opening_aum_chf": 207972852,
+    "subscriptions_chf": 9352809,
+    "redemptions_chf": 7994706,
+    "market_pnl_chf": 11209737,
+    "reported_closing_aum_chf": 220540692
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-09",
+    "opening_aum_chf": 220540692,
+    "subscriptions_chf": 8589581,
+    "redemptions_chf": 2569838,
+    "market_pnl_chf": -1411460,
+    "reported_closing_aum_chf": 225148975
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-10",
+    "opening_aum_chf": 225148975,
+    "subscriptions_chf": 5499409,
+    "redemptions_chf": 3050744,
+    "market_pnl_chf": -652932,
+    "reported_closing_aum_chf": 226944708
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-11",
+    "opening_aum_chf": 226944708,
+    "subscriptions_chf": 4574961,
+    "redemptions_chf": 10079149,
+    "market_pnl_chf": 1838252,
+    "reported_closing_aum_chf": 223278772
+  },
+  {
+    "fund_id": "F03",
+    "fund_name": "Jura Multi-Asset",
+    "month": "2025-12",
+    "opening_aum_chf": 223278772,
+    "subscriptions_chf": 3484962,
+    "redemptions_chf": 8119047,
+    "market_pnl_chf": -4286952,
+    "reported_closing_aum_chf": 214357735
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-01",
+    "opening_aum_chf": 350000000,
+    "subscriptions_chf": 15152447,
+    "redemptions_chf": 15685918,
+    "market_pnl_chf": 3080000,
+    "reported_closing_aum_chf": 352546529
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-02",
+    "opening_aum_chf": 352546529,
+    "subscriptions_chf": 9600100,
+    "redemptions_chf": 11893626,
+    "market_pnl_chf": 4230558,
+    "reported_closing_aum_chf": 354483561
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-03",
+    "opening_aum_chf": 354483561,
+    "subscriptions_chf": 15508080,
+    "redemptions_chf": 9984813,
+    "market_pnl_chf": 5671737,
+    "reported_closing_aum_chf": 365678565
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-04",
+    "opening_aum_chf": 365678565,
+    "subscriptions_chf": 9759159,
+    "redemptions_chf": 12769138,
+    "market_pnl_chf": 9434507,
+    "reported_closing_aum_chf": 372103093
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-05",
+    "opening_aum_chf": 372103093,
+    "subscriptions_chf": 9345003,
+    "redemptions_chf": 14552504,
+    "market_pnl_chf": 4428027,
+    "reported_closing_aum_chf": 371323619
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-06",
+    "opening_aum_chf": 371323619,
+    "subscriptions_chf": 4194958,
+    "redemptions_chf": 16127014,
+    "market_pnl_chf": 5050001,
+    "reported_closing_aum_chf": 364441564
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-07",
+    "opening_aum_chf": 364441564,
+    "subscriptions_chf": 10496429,
+    "redemptions_chf": 11665229,
+    "market_pnl_chf": 3316418,
+    "reported_closing_aum_chf": 366589182
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-08",
+    "opening_aum_chf": 366589182,
+    "subscriptions_chf": 5281874,
+    "redemptions_chf": 3590911,
+    "market_pnl_chf": 5095590,
+    "reported_closing_aum_chf": 373375735
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-09",
+    "opening_aum_chf": 373375735,
+    "subscriptions_chf": 10746040,
+    "redemptions_chf": 11117360,
+    "market_pnl_chf": -1904216,
+    "reported_closing_aum_chf": 371100199
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-10",
+    "opening_aum_chf": 371100199,
+    "subscriptions_chf": 8078479,
+    "redemptions_chf": 10519537,
+    "market_pnl_chf": -14138918,
+    "reported_closing_aum_chf": 354520223
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-11",
+    "opening_aum_chf": 354520223,
+    "subscriptions_chf": 4669162,
+    "redemptions_chf": 11928780,
+    "market_pnl_chf": -886301,
+    "reported_closing_aum_chf": 346374304
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2024-12",
+    "opening_aum_chf": 346374304,
+    "subscriptions_chf": 5038859,
+    "redemptions_chf": 7215473,
+    "market_pnl_chf": -1281585,
+    "reported_closing_aum_chf": 342916105
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-01",
+    "opening_aum_chf": 342916105,
+    "subscriptions_chf": 6051471,
+    "redemptions_chf": 12027638,
+    "market_pnl_chf": -3394869,
+    "reported_closing_aum_chf": 333545069
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-02",
+    "opening_aum_chf": 333545069,
+    "subscriptions_chf": 2635581,
+    "redemptions_chf": 7782080,
+    "market_pnl_chf": 21146757,
+    "reported_closing_aum_chf": 349545327
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-03",
+    "opening_aum_chf": 349545327,
+    "subscriptions_chf": 2772044,
+    "redemptions_chf": 4728010,
+    "market_pnl_chf": 1013681,
+    "reported_closing_aum_chf": 348603042
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-04",
+    "opening_aum_chf": 348603042,
+    "subscriptions_chf": 5441002,
+    "redemptions_chf": 14756498,
+    "market_pnl_chf": 10667253,
+    "reported_closing_aum_chf": 349954799
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-05",
+    "opening_aum_chf": 349954799,
+    "subscriptions_chf": 6922485,
+    "redemptions_chf": 3957944,
+    "market_pnl_chf": -7594019,
+    "reported_closing_aum_chf": 345325321
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-06",
+    "opening_aum_chf": 345325321,
+    "subscriptions_chf": 13243156,
+    "redemptions_chf": 11444633,
+    "market_pnl_chf": -12811569,
+    "reported_closing_aum_chf": 334312275
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-07",
+    "opening_aum_chf": 334312275,
+    "subscriptions_chf": 10416854,
+    "redemptions_chf": 1776176,
+    "market_pnl_chf": -10296818,
+    "reported_closing_aum_chf": 332656135
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-08",
+    "opening_aum_chf": 332656135,
+    "subscriptions_chf": 12535869,
+    "redemptions_chf": 5646888,
+    "market_pnl_chf": -6154138,
+    "reported_closing_aum_chf": 333390978
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-09",
+    "opening_aum_chf": 333390978,
+    "subscriptions_chf": 3457813,
+    "redemptions_chf": 3206270,
+    "market_pnl_chf": -10968563,
+    "reported_closing_aum_chf": 322673958
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-10",
+    "opening_aum_chf": 322673958,
+    "subscriptions_chf": 2994879,
+    "redemptions_chf": 8753804,
+    "market_pnl_chf": 32267,
+    "reported_closing_aum_chf": 316947300
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-11",
+    "opening_aum_chf": 316947300,
+    "subscriptions_chf": 10682546,
+    "redemptions_chf": 4165921,
+    "market_pnl_chf": 8811135,
+    "reported_closing_aum_chf": 332275060
+  },
+  {
+    "fund_id": "F04",
+    "fund_name": "Cedar Real Estate",
+    "month": "2025-12",
+    "opening_aum_chf": 332275060,
+    "subscriptions_chf": 10091034,
+    "redemptions_chf": 5169986,
+    "market_pnl_chf": -11795765,
+    "reported_closing_aum_chf": 325400343
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-01",
+    "opening_aum_chf": 260000000,
+    "subscriptions_chf": 10099479,
+    "redemptions_chf": 2259904,
+    "market_pnl_chf": 1430000,
+    "reported_closing_aum_chf": 269269575
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-02",
+    "opening_aum_chf": 269269575,
+    "subscriptions_chf": 5908591,
+    "redemptions_chf": 4326411,
+    "market_pnl_chf": 6731739,
+    "reported_closing_aum_chf": 277583494
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-03",
+    "opening_aum_chf": 277583494,
+    "subscriptions_chf": 8462004,
+    "redemptions_chf": 4296496,
+    "market_pnl_chf": 1110334,
+    "reported_closing_aum_chf": 282859336
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-04",
+    "opening_aum_chf": 282859336,
+    "subscriptions_chf": 9800860,
+    "redemptions_chf": 7656215,
+    "market_pnl_chf": 537433,
+    "reported_closing_aum_chf": 285541414
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-05",
+    "opening_aum_chf": 285541414,
+    "subscriptions_chf": 2287117,
+    "redemptions_chf": 11514245,
+    "market_pnl_chf": 1227828,
+    "reported_closing_aum_chf": 277542114
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-06",
+    "opening_aum_chf": 277542114,
+    "subscriptions_chf": 11422840,
+    "redemptions_chf": 7444682,
+    "market_pnl_chf": 3302751,
+    "reported_closing_aum_chf": 284823023
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-07",
+    "opening_aum_chf": 284823023,
+    "subscriptions_chf": 3111336,
+    "redemptions_chf": 2876092,
+    "market_pnl_chf": -3047606,
+    "reported_closing_aum_chf": 282010661
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-08",
+    "opening_aum_chf": 282010661,
+    "subscriptions_chf": 4887339,
+    "redemptions_chf": 11550948,
+    "market_pnl_chf": 2989313,
+    "reported_closing_aum_chf": 278336365
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-09",
+    "opening_aum_chf": 278336365,
+    "subscriptions_chf": 11399818,
+    "redemptions_chf": 3730559,
+    "market_pnl_chf": -5650228,
+    "reported_closing_aum_chf": 280355396
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-10",
+    "opening_aum_chf": 280355396,
+    "subscriptions_chf": 4200057,
+    "redemptions_chf": 2554527,
+    "market_pnl_chf": 2354985,
+    "reported_closing_aum_chf": 284355911
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-11",
+    "opening_aum_chf": 284355911,
+    "subscriptions_chf": 6044012,
+    "redemptions_chf": 8481330,
+    "market_pnl_chf": -6255830,
+    "reported_closing_aum_chf": 275662763
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2024-12",
+    "opening_aum_chf": 275662763,
+    "subscriptions_chf": 3082498,
+    "redemptions_chf": 11631657,
+    "market_pnl_chf": 7167232,
+    "reported_closing_aum_chf": 274280836
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-01",
+    "opening_aum_chf": 274280836,
+    "subscriptions_chf": 10266570,
+    "redemptions_chf": 11041627,
+    "market_pnl_chf": -6089035,
+    "reported_closing_aum_chf": 267416744
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-02",
+    "opening_aum_chf": 267416744,
+    "subscriptions_chf": 1602215,
+    "redemptions_chf": 9215871,
+    "market_pnl_chf": -2888101,
+    "reported_closing_aum_chf": 256914987
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-03",
+    "opening_aum_chf": 256914987,
+    "subscriptions_chf": 9528824,
+    "redemptions_chf": 10164215,
+    "market_pnl_chf": 7347769,
+    "reported_closing_aum_chf": 263627365
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-04",
+    "opening_aum_chf": 263627365,
+    "subscriptions_chf": 9867565,
+    "redemptions_chf": 4131628,
+    "market_pnl_chf": 1291774,
+    "reported_closing_aum_chf": 270655076
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-05",
+    "opening_aum_chf": 270655076,
+    "subscriptions_chf": 10795530,
+    "redemptions_chf": 10648580,
+    "market_pnl_chf": -622507,
+    "reported_closing_aum_chf": 270179519
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-06",
+    "opening_aum_chf": 270179519,
+    "subscriptions_chf": 3754779,
+    "redemptions_chf": 10175897,
+    "market_pnl_chf": -1837221,
+    "reported_closing_aum_chf": 261921180
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-07",
+    "opening_aum_chf": 261921180,
+    "subscriptions_chf": 9642319,
+    "redemptions_chf": 3694089,
+    "market_pnl_chf": 1597719,
+    "reported_closing_aum_chf": 269467129
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-08",
+    "opening_aum_chf": 269467129,
+    "subscriptions_chf": 1602407,
+    "redemptions_chf": 3429021,
+    "market_pnl_chf": -2236577,
+    "reported_closing_aum_chf": 265403938
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-09",
+    "opening_aum_chf": 265403938,
+    "subscriptions_chf": 11591667,
+    "redemptions_chf": 4290255,
+    "market_pnl_chf": 6767800,
+    "reported_closing_aum_chf": 279473150
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-10",
+    "opening_aum_chf": 279473150,
+    "subscriptions_chf": 8568443,
+    "redemptions_chf": 5865341,
+    "market_pnl_chf": 5282043,
+    "reported_closing_aum_chf": 287458295
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-11",
+    "opening_aum_chf": 287458295,
+    "subscriptions_chf": 12236952,
+    "redemptions_chf": 2763529,
+    "market_pnl_chf": 488679,
+    "reported_closing_aum_chf": 297420397
+  },
+  {
+    "fund_id": "F05",
+    "fund_name": "Valley Credit",
+    "month": "2025-12",
+    "opening_aum_chf": 297420397,
+    "subscriptions_chf": 13031779,
+    "redemptions_chf": 3611490,
+    "market_pnl_chf": 3866465,
+    "reported_closing_aum_chf": 310707151
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-01",
+    "opening_aum_chf": 460000000,
+    "subscriptions_chf": 4294607,
+    "redemptions_chf": 10295973,
+    "market_pnl_chf": -2438000,
+    "reported_closing_aum_chf": 451560634
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-02",
+    "opening_aum_chf": 451560634,
+    "subscriptions_chf": 15417094,
+    "redemptions_chf": 7923576,
+    "market_pnl_chf": -18784922,
+    "reported_closing_aum_chf": 440269230
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-03",
+    "opening_aum_chf": 440269230,
+    "subscriptions_chf": 8984934,
+    "redemptions_chf": 12355505,
+    "market_pnl_chf": -14132642,
+    "reported_closing_aum_chf": 422766017
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-04",
+    "opening_aum_chf": 422766017,
+    "subscriptions_chf": 6421351,
+    "redemptions_chf": 14099843,
+    "market_pnl_chf": 47730283,
+    "reported_closing_aum_chf": 462817808
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-05",
+    "opening_aum_chf": 462817808,
+    "subscriptions_chf": 12282296,
+    "redemptions_chf": 15632690,
+    "market_pnl_chf": 2175244,
+    "reported_closing_aum_chf": 461642658
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-06",
+    "opening_aum_chf": 461642658,
+    "subscriptions_chf": 16008846,
+    "redemptions_chf": 14691842,
+    "market_pnl_chf": -3923963,
+    "reported_closing_aum_chf": 459035699
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-07",
+    "opening_aum_chf": 459035699,
+    "subscriptions_chf": 14491531,
+    "redemptions_chf": 8358123,
+    "market_pnl_chf": 7941318,
+    "reported_closing_aum_chf": 473110425
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-08",
+    "opening_aum_chf": 473110425,
+    "subscriptions_chf": 8306223,
+    "redemptions_chf": 18413747,
+    "market_pnl_chf": -1987064,
+    "reported_closing_aum_chf": 461015837
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-09",
+    "opening_aum_chf": 461015837,
+    "subscriptions_chf": 8008484,
+    "redemptions_chf": 9836103,
+    "market_pnl_chf": -16734875,
+    "reported_closing_aum_chf": 442453343
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-10",
+    "opening_aum_chf": 442453343,
+    "subscriptions_chf": 9334003,
+    "redemptions_chf": 7444812,
+    "market_pnl_chf": 16990208,
+    "reported_closing_aum_chf": 461332742
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-11",
+    "opening_aum_chf": 461332742,
+    "subscriptions_chf": 19659486,
+    "redemptions_chf": 14805422,
+    "market_pnl_chf": 18222643,
+    "reported_closing_aum_chf": 484409449
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2024-12",
+    "opening_aum_chf": 484409449,
+    "subscriptions_chf": 19915149,
+    "redemptions_chf": 14348497,
+    "market_pnl_chf": -7508346,
+    "reported_closing_aum_chf": 482467755
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-01",
+    "opening_aum_chf": 482467755,
+    "subscriptions_chf": 2420173,
+    "redemptions_chf": 7949403,
+    "market_pnl_chf": 29382286,
+    "reported_closing_aum_chf": 506320811
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-02",
+    "opening_aum_chf": 506320811,
+    "subscriptions_chf": 11238057,
+    "redemptions_chf": 14277939,
+    "market_pnl_chf": -13569398,
+    "reported_closing_aum_chf": 489711531
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-03",
+    "opening_aum_chf": 489711531,
+    "subscriptions_chf": 11109788,
+    "redemptions_chf": 6634639,
+    "market_pnl_chf": -19980230,
+    "reported_closing_aum_chf": 474206450
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-04",
+    "opening_aum_chf": 474206450,
+    "subscriptions_chf": 11346550,
+    "redemptions_chf": 19464863,
+    "market_pnl_chf": 5595636,
+    "reported_closing_aum_chf": 471683773
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-05",
+    "opening_aum_chf": 471683773,
+    "subscriptions_chf": 3958286,
+    "redemptions_chf": 12083633,
+    "market_pnl_chf": -11603421,
+    "reported_closing_aum_chf": 451955005
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-06",
+    "opening_aum_chf": 451955005,
+    "subscriptions_chf": 13702207,
+    "redemptions_chf": 8319375,
+    "market_pnl_chf": 16677140,
+    "reported_closing_aum_chf": 474014977
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-07",
+    "opening_aum_chf": 474014977,
+    "subscriptions_chf": 15126684,
+    "redemptions_chf": 6629396,
+    "market_pnl_chf": -32849238,
+    "reported_closing_aum_chf": 449663027
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-08",
+    "opening_aum_chf": 449663027,
+    "subscriptions_chf": 5829970,
+    "redemptions_chf": 2687643,
+    "market_pnl_chf": 2383214,
+    "reported_closing_aum_chf": 455188568
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-09",
+    "opening_aum_chf": 455188568,
+    "subscriptions_chf": 17747578,
+    "redemptions_chf": 3601966,
+    "market_pnl_chf": 26400937,
+    "reported_closing_aum_chf": 495735117
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-10",
+    "opening_aum_chf": 495735117,
+    "subscriptions_chf": 10696794,
+    "redemptions_chf": 14966548,
+    "market_pnl_chf": 14326745,
+    "reported_closing_aum_chf": 505792108
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-11",
+    "opening_aum_chf": 505792108,
+    "subscriptions_chf": 12531043,
+    "redemptions_chf": 7465177,
+    "market_pnl_chf": 36973403,
+    "reported_closing_aum_chf": 547831377
+  },
+  {
+    "fund_id": "F06",
+    "fund_name": "Horizon Equity",
+    "month": "2025-12",
+    "opening_aum_chf": 547831377,
+    "subscriptions_chf": 17115523,
+    "redemptions_chf": 2860662,
+    "market_pnl_chf": 2191326,
+    "reported_closing_aum_chf": 564277564
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-01",
+    "opening_aum_chf": 180000000,
+    "subscriptions_chf": 1667429,
+    "redemptions_chf": 3961053,
+    "market_pnl_chf": -2304000,
+    "reported_closing_aum_chf": 175402376
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-02",
+    "opening_aum_chf": 175402376,
+    "subscriptions_chf": 2111050,
+    "redemptions_chf": 7598193,
+    "market_pnl_chf": 87701,
+    "reported_closing_aum_chf": 170002934
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-03",
+    "opening_aum_chf": 170002934,
+    "subscriptions_chf": 2544592,
+    "redemptions_chf": 6618801,
+    "market_pnl_chf": 544009,
+    "reported_closing_aum_chf": 166472734
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-04",
+    "opening_aum_chf": 166472734,
+    "subscriptions_chf": 3871902,
+    "redemptions_chf": 6168924,
+    "market_pnl_chf": -1747964,
+    "reported_closing_aum_chf": 162427748
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-05",
+    "opening_aum_chf": 162427748,
+    "subscriptions_chf": 4680858,
+    "redemptions_chf": 6984651,
+    "market_pnl_chf": -3410983,
+    "reported_closing_aum_chf": 156712972
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-06",
+    "opening_aum_chf": 156712972,
+    "subscriptions_chf": 6371485,
+    "redemptions_chf": 4623988,
+    "market_pnl_chf": 203727,
+    "reported_closing_aum_chf": 158664196
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-07",
+    "opening_aum_chf": 158664196,
+    "subscriptions_chf": 6064585,
+    "redemptions_chf": 4270427,
+    "market_pnl_chf": -1205848,
+    "reported_closing_aum_chf": 159252506
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-08",
+    "opening_aum_chf": 159252506,
+    "subscriptions_chf": 6511568,
+    "redemptions_chf": 5533422,
+    "market_pnl_chf": -605160,
+    "reported_closing_aum_chf": 159625492
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-09",
+    "opening_aum_chf": 159625492,
+    "subscriptions_chf": 2376758,
+    "redemptions_chf": 4869608,
+    "market_pnl_chf": 750240,
+    "reported_closing_aum_chf": 157882882
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-10",
+    "opening_aum_chf": 157882882,
+    "subscriptions_chf": 5625769,
+    "redemptions_chf": 4081587,
+    "market_pnl_chf": -284189,
+    "reported_closing_aum_chf": 159142875
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-11",
+    "opening_aum_chf": 159142875,
+    "subscriptions_chf": 1288951,
+    "redemptions_chf": 2614578,
+    "market_pnl_chf": -302371,
+    "reported_closing_aum_chf": 157514877
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2024-12",
+    "opening_aum_chf": 157514877,
+    "subscriptions_chf": 2499541,
+    "redemptions_chf": 2801935,
+    "market_pnl_chf": -236272,
+    "reported_closing_aum_chf": 156976211
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-01",
+    "opening_aum_chf": 156976211,
+    "subscriptions_chf": 2236983,
+    "redemptions_chf": 5142226,
+    "market_pnl_chf": 345348,
+    "reported_closing_aum_chf": 154416316
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-02",
+    "opening_aum_chf": 154416316,
+    "subscriptions_chf": 5135387,
+    "redemptions_chf": 1168801,
+    "market_pnl_chf": -988264,
+    "reported_closing_aum_chf": 157394638
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-03",
+    "opening_aum_chf": 157394638,
+    "subscriptions_chf": 3404599,
+    "redemptions_chf": 2089158,
+    "market_pnl_chf": 1573946,
+    "reported_closing_aum_chf": 160284025
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-04",
+    "opening_aum_chf": 160284025,
+    "subscriptions_chf": 3495112,
+    "redemptions_chf": 6602666,
+    "market_pnl_chf": -1474613,
+    "reported_closing_aum_chf": 155701858
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-05",
+    "opening_aum_chf": 155701858,
+    "subscriptions_chf": 6114300,
+    "redemptions_chf": 5546689,
+    "market_pnl_chf": -607237,
+    "reported_closing_aum_chf": 155662232
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-06",
+    "opening_aum_chf": 155662232,
+    "subscriptions_chf": 3146750,
+    "redemptions_chf": 815023,
+    "market_pnl_chf": -933973,
+    "reported_closing_aum_chf": 157059986
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-07",
+    "opening_aum_chf": 157059986,
+    "subscriptions_chf": 6147001,
+    "redemptions_chf": 6775130,
+    "market_pnl_chf": 2560078,
+    "reported_closing_aum_chf": 158991935
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-08",
+    "opening_aum_chf": 158991935,
+    "subscriptions_chf": 3459800,
+    "redemptions_chf": 5548918,
+    "market_pnl_chf": -1415028,
+    "reported_closing_aum_chf": 155487789
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-09",
+    "opening_aum_chf": 155487789,
+    "subscriptions_chf": 2149082,
+    "redemptions_chf": 2142134,
+    "market_pnl_chf": -31098,
+    "reported_closing_aum_chf": 155463639
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-10",
+    "opening_aum_chf": 155463639,
+    "subscriptions_chf": 3487584,
+    "redemptions_chf": 957810,
+    "market_pnl_chf": -606308,
+    "reported_closing_aum_chf": 157387105
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-11",
+    "opening_aum_chf": 157387105,
+    "subscriptions_chf": 3332305,
+    "redemptions_chf": 1825972,
+    "market_pnl_chf": 2486716,
+    "reported_closing_aum_chf": 161380154
+  },
+  {
+    "fund_id": "F07",
+    "fund_name": "Glacier Income",
+    "month": "2025-12",
+    "opening_aum_chf": 161380154,
+    "subscriptions_chf": 3824001,
+    "redemptions_chf": 1630765,
+    "market_pnl_chf": 306622,
+    "reported_closing_aum_chf": 163880012
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-01",
+    "opening_aum_chf": 320000000,
+    "subscriptions_chf": 6643459,
+    "redemptions_chf": 8824217,
+    "market_pnl_chf": -64000,
+    "reported_closing_aum_chf": 317755242
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-02",
+    "opening_aum_chf": 317755242,
+    "subscriptions_chf": 1933249,
+    "redemptions_chf": 9758259,
+    "market_pnl_chf": 6450431,
+    "reported_closing_aum_chf": 316380663
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-03",
+    "opening_aum_chf": 316380663,
+    "subscriptions_chf": 2218267,
+    "redemptions_chf": 6379549,
+    "market_pnl_chf": 7213479,
+    "reported_closing_aum_chf": 319432860
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-04",
+    "opening_aum_chf": 319432860,
+    "subscriptions_chf": 4301614,
+    "redemptions_chf": 5773376,
+    "market_pnl_chf": 1629108,
+    "reported_closing_aum_chf": 319590206
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-05",
+    "opening_aum_chf": 319590206,
+    "subscriptions_chf": 11211350,
+    "redemptions_chf": 12232945,
+    "market_pnl_chf": -6040255,
+    "reported_closing_aum_chf": 312528356
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-06",
+    "opening_aum_chf": 312528356,
+    "subscriptions_chf": 4716322,
+    "redemptions_chf": 2586563,
+    "market_pnl_chf": 9969655,
+    "reported_closing_aum_chf": 324627770
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-07",
+    "opening_aum_chf": 324627770,
+    "subscriptions_chf": 14607053,
+    "redemptions_chf": 6167413,
+    "market_pnl_chf": 2272394,
+    "reported_closing_aum_chf": 335339804
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-08",
+    "opening_aum_chf": 335339804,
+    "subscriptions_chf": 10397467,
+    "redemptions_chf": 12155841,
+    "market_pnl_chf": -6304388,
+    "reported_closing_aum_chf": 327277042
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-09",
+    "opening_aum_chf": 327277042,
+    "subscriptions_chf": 14067830,
+    "redemptions_chf": 4246232,
+    "market_pnl_chf": -9131029,
+    "reported_closing_aum_chf": 327967611
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-10",
+    "opening_aum_chf": 327967611,
+    "subscriptions_chf": 1907197,
+    "redemptions_chf": 3638897,
+    "market_pnl_chf": 9019109,
+    "reported_closing_aum_chf": 335255020
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-11",
+    "opening_aum_chf": 335255020,
+    "subscriptions_chf": 9239220,
+    "redemptions_chf": 4599223,
+    "market_pnl_chf": 9353615,
+    "reported_closing_aum_chf": 349248632
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2024-12",
+    "opening_aum_chf": 349248632,
+    "subscriptions_chf": 11517731,
+    "redemptions_chf": 12459768,
+    "market_pnl_chf": 6635724,
+    "reported_closing_aum_chf": 354942319
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-01",
+    "opening_aum_chf": 354942319,
+    "subscriptions_chf": 12393530,
+    "redemptions_chf": 3400814,
+    "market_pnl_chf": 10932223,
+    "reported_closing_aum_chf": 374867258
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-02",
+    "opening_aum_chf": 374867258,
+    "subscriptions_chf": 14159504,
+    "redemptions_chf": 16340026,
+    "market_pnl_chf": 2848991,
+    "reported_closing_aum_chf": 375535727
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-03",
+    "opening_aum_chf": 375535727,
+    "subscriptions_chf": 6563722,
+    "redemptions_chf": 12052403,
+    "market_pnl_chf": 2553643,
+    "reported_closing_aum_chf": 372600689
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-04",
+    "opening_aum_chf": 372600689,
+    "subscriptions_chf": 16143638,
+    "redemptions_chf": 7774752,
+    "market_pnl_chf": 558901,
+    "reported_closing_aum_chf": 381528476
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-05",
+    "opening_aum_chf": 381528476,
+    "subscriptions_chf": 12447205,
+    "redemptions_chf": 11480076,
+    "market_pnl_chf": -2060254,
+    "reported_closing_aum_chf": 380435351
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-06",
+    "opening_aum_chf": 380435351,
+    "subscriptions_chf": 3452851,
+    "redemptions_chf": 13657338,
+    "market_pnl_chf": 8331534,
+    "reported_closing_aum_chf": 378562398
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-07",
+    "opening_aum_chf": 378562398,
+    "subscriptions_chf": 3725888,
+    "redemptions_chf": 16790671,
+    "market_pnl_chf": -8214804,
+    "reported_closing_aum_chf": 357282811
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-08",
+    "opening_aum_chf": 357282811,
+    "subscriptions_chf": 12971300,
+    "redemptions_chf": 6748412,
+    "market_pnl_chf": -5859438,
+    "reported_closing_aum_chf": 357646261
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-09",
+    "opening_aum_chf": 357646261,
+    "subscriptions_chf": 9026431,
+    "redemptions_chf": 6669833,
+    "market_pnl_chf": 4685166,
+    "reported_closing_aum_chf": 364688025
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-10",
+    "opening_aum_chf": 364688025,
+    "subscriptions_chf": 14216642,
+    "redemptions_chf": 13819210,
+    "market_pnl_chf": 18088526,
+    "reported_closing_aum_chf": 383173983
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-11",
+    "opening_aum_chf": 383173983,
+    "subscriptions_chf": 11657457,
+    "redemptions_chf": 14617433,
+    "market_pnl_chf": 15135372,
+    "reported_closing_aum_chf": 395349379
+  },
+  {
+    "fund_id": "F08",
+    "fund_name": "Meadow Balanced",
+    "month": "2025-12",
+    "opening_aum_chf": 395349379,
+    "subscriptions_chf": 13162108,
+    "redemptions_chf": 8863530,
+    "market_pnl_chf": -1027908,
+    "reported_closing_aum_chf": 398620049
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-01",
+    "opening_aum_chf": 140000000,
+    "subscriptions_chf": 2212461,
+    "redemptions_chf": 5225916,
+    "market_pnl_chf": -19026000,
+    "reported_closing_aum_chf": 117960545
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-02",
+    "opening_aum_chf": 117960545,
+    "subscriptions_chf": 3129129,
+    "redemptions_chf": 2871148,
+    "market_pnl_chf": -9071166,
+    "reported_closing_aum_chf": 109147360
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-03",
+    "opening_aum_chf": 109147360,
+    "subscriptions_chf": 1717523,
+    "redemptions_chf": 4264227,
+    "market_pnl_chf": 4147600,
+    "reported_closing_aum_chf": 110748256
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-04",
+    "opening_aum_chf": 110748256,
+    "subscriptions_chf": 4233822,
+    "redemptions_chf": 937652,
+    "market_pnl_chf": 3676842,
+    "reported_closing_aum_chf": 117721268
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-05",
+    "opening_aum_chf": 117721268,
+    "subscriptions_chf": 2776849,
+    "redemptions_chf": 3462567,
+    "market_pnl_chf": -2801766,
+    "reported_closing_aum_chf": 114233784
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-06",
+    "opening_aum_chf": 114233784,
+    "subscriptions_chf": 2302904,
+    "redemptions_chf": 702309,
+    "market_pnl_chf": 2718764,
+    "reported_closing_aum_chf": 118553143
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-07",
+    "opening_aum_chf": 118553143,
+    "subscriptions_chf": 1598665,
+    "redemptions_chf": 4376187,
+    "market_pnl_chf": -2857131,
+    "reported_closing_aum_chf": 112918490
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-08",
+    "opening_aum_chf": 112918490,
+    "subscriptions_chf": 2101814,
+    "redemptions_chf": 4540769,
+    "market_pnl_chf": -1084018,
+    "reported_closing_aum_chf": 109395517
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-09",
+    "opening_aum_chf": 109395517,
+    "subscriptions_chf": 591397,
+    "redemptions_chf": 4695529,
+    "market_pnl_chf": -4146090,
+    "reported_closing_aum_chf": 101145295
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-10",
+    "opening_aum_chf": 101145295,
+    "subscriptions_chf": 852100,
+    "redemptions_chf": 3419013,
+    "market_pnl_chf": -8829984,
+    "reported_closing_aum_chf": 89748398
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-11",
+    "opening_aum_chf": 89748398,
+    "subscriptions_chf": 2927985,
+    "redemptions_chf": 2767492,
+    "market_pnl_chf": 897484,
+    "reported_closing_aum_chf": 90806375
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2024-12",
+    "opening_aum_chf": 90806375,
+    "subscriptions_chf": 2236820,
+    "redemptions_chf": 3334166,
+    "market_pnl_chf": 3214546,
+    "reported_closing_aum_chf": 92923575
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-01",
+    "opening_aum_chf": 92923575,
+    "subscriptions_chf": 3035951,
+    "redemptions_chf": 1602768,
+    "market_pnl_chf": 2285920,
+    "reported_closing_aum_chf": 96642678
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-02",
+    "opening_aum_chf": 96642678,
+    "subscriptions_chf": 2731337,
+    "redemptions_chf": 2312700,
+    "market_pnl_chf": -5054412,
+    "reported_closing_aum_chf": 92006903
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-03",
+    "opening_aum_chf": 92006903,
+    "subscriptions_chf": 3205283,
+    "redemptions_chf": 1677438,
+    "market_pnl_chf": -690052,
+    "reported_closing_aum_chf": 92844696
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-04",
+    "opening_aum_chf": 92844696,
+    "subscriptions_chf": 3074478,
+    "redemptions_chf": 1470350,
+    "market_pnl_chf": 306387,
+    "reported_closing_aum_chf": 94755211
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-05",
+    "opening_aum_chf": 94755211,
+    "subscriptions_chf": 1203711,
+    "redemptions_chf": 926913,
+    "market_pnl_chf": 2927936,
+    "reported_closing_aum_chf": 97959945
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-06",
+    "opening_aum_chf": 97959945,
+    "subscriptions_chf": 2589528,
+    "redemptions_chf": 3476362,
+    "market_pnl_chf": 1802463,
+    "reported_closing_aum_chf": 98875574
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-07",
+    "opening_aum_chf": 98875574,
+    "subscriptions_chf": 2409394,
+    "redemptions_chf": 3360128,
+    "market_pnl_chf": 3767159,
+    "reported_closing_aum_chf": 101691999
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-08",
+    "opening_aum_chf": 101691999,
+    "subscriptions_chf": 4480985,
+    "redemptions_chf": 2642515,
+    "market_pnl_chf": -162707,
+    "reported_closing_aum_chf": 103367762
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-09",
+    "opening_aum_chf": 103367762,
+    "subscriptions_chf": 1319459,
+    "redemptions_chf": 1457416,
+    "market_pnl_chf": 2873624,
+    "reported_closing_aum_chf": 106103429
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-10",
+    "opening_aum_chf": 106103429,
+    "subscriptions_chf": 1292092,
+    "redemptions_chf": 590565,
+    "market_pnl_chf": -4116813,
+    "reported_closing_aum_chf": 102688143
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-11",
+    "opening_aum_chf": 102688143,
+    "subscriptions_chf": 4515382,
+    "redemptions_chf": 2786377,
+    "market_pnl_chf": -585322,
+    "reported_closing_aum_chf": 103831826
+  },
+  {
+    "fund_id": "F09",
+    "fund_name": "Summit Small Cap",
+    "month": "2025-12",
+    "opening_aum_chf": 103831826,
+    "subscriptions_chf": 3415724,
+    "redemptions_chf": 1043632,
+    "market_pnl_chf": 4776264,
+    "reported_closing_aum_chf": 110980182
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-01",
+    "opening_aum_chf": 290000000,
+    "subscriptions_chf": 11573549,
+    "redemptions_chf": 8109145,
+    "market_pnl_chf": -11368000,
+    "reported_closing_aum_chf": 282096404
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-02",
+    "opening_aum_chf": 282096404,
+    "subscriptions_chf": 6707090,
+    "redemptions_chf": 6380669,
+    "market_pnl_chf": 2820964,
+    "reported_closing_aum_chf": 285243789
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-03",
+    "opening_aum_chf": 285243789,
+    "subscriptions_chf": 12163521,
+    "redemptions_chf": 6876990,
+    "market_pnl_chf": 5248486,
+    "reported_closing_aum_chf": 295778806
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-04",
+    "opening_aum_chf": 295778806,
+    "subscriptions_chf": 11205469,
+    "redemptions_chf": 6219725,
+    "market_pnl_chf": 19669291,
+    "reported_closing_aum_chf": 320433841
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-05",
+    "opening_aum_chf": 320433841,
+    "subscriptions_chf": 2289296,
+    "redemptions_chf": 3514487,
+    "market_pnl_chf": 11247228,
+    "reported_closing_aum_chf": 330455878
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-06",
+    "opening_aum_chf": 330455878,
+    "subscriptions_chf": 9092026,
+    "redemptions_chf": 5668449,
+    "market_pnl_chf": 9451038,
+    "reported_closing_aum_chf": 343330493
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-07",
+    "opening_aum_chf": 343330493,
+    "subscriptions_chf": 12214922,
+    "redemptions_chf": 10043346,
+    "market_pnl_chf": 858326,
+    "reported_closing_aum_chf": 346360395
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-08",
+    "opening_aum_chf": 346360395,
+    "subscriptions_chf": 12687054,
+    "redemptions_chf": 4858565,
+    "market_pnl_chf": -17560472,
+    "reported_closing_aum_chf": 336628412
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-09",
+    "opening_aum_chf": 336628412,
+    "subscriptions_chf": 7644441,
+    "redemptions_chf": 13265404,
+    "market_pnl_chf": -1413839,
+    "reported_closing_aum_chf": 329593610
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-10",
+    "opening_aum_chf": 329593610,
+    "subscriptions_chf": 14700287,
+    "redemptions_chf": 5674023,
+    "market_pnl_chf": -15227225,
+    "reported_closing_aum_chf": 323392649
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-11",
+    "opening_aum_chf": 323392649,
+    "subscriptions_chf": 11190541,
+    "redemptions_chf": 13874711,
+    "market_pnl_chf": -14164598,
+    "reported_closing_aum_chf": 306543881
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2024-12",
+    "opening_aum_chf": 306543881,
+    "subscriptions_chf": 4080564,
+    "redemptions_chf": 4120259,
+    "market_pnl_chf": -3709181,
+    "reported_closing_aum_chf": 302795005
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-01",
+    "opening_aum_chf": 302795005,
+    "subscriptions_chf": 3619170,
+    "redemptions_chf": 2423146,
+    "market_pnl_chf": -6419254,
+    "reported_closing_aum_chf": 297571775
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-02",
+    "opening_aum_chf": 297571775,
+    "subscriptions_chf": 1519708,
+    "redemptions_chf": 6850146,
+    "market_pnl_chf": -9224725,
+    "reported_closing_aum_chf": 283016612
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-03",
+    "opening_aum_chf": 283016612,
+    "subscriptions_chf": 4035548,
+    "redemptions_chf": 9418293,
+    "market_pnl_chf": -5547126,
+    "reported_closing_aum_chf": 272086741
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-04",
+    "opening_aum_chf": 272086741,
+    "subscriptions_chf": 9011377,
+    "redemptions_chf": 6301870,
+    "market_pnl_chf": -10883470,
+    "reported_closing_aum_chf": 263912778
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-05",
+    "opening_aum_chf": 263912778,
+    "subscriptions_chf": 9636279,
+    "redemptions_chf": 7917996,
+    "market_pnl_chf": -26734364,
+    "reported_closing_aum_chf": 238896697
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-06",
+    "opening_aum_chf": 238896697,
+    "subscriptions_chf": 7512661,
+    "redemptions_chf": 10116496,
+    "market_pnl_chf": -12518187,
+    "reported_closing_aum_chf": 223774675
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-07",
+    "opening_aum_chf": 223774675,
+    "subscriptions_chf": 6915843,
+    "redemptions_chf": 9250052,
+    "market_pnl_chf": 7138412,
+    "reported_closing_aum_chf": 228578878
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-08",
+    "opening_aum_chf": 228578878,
+    "subscriptions_chf": 8700911,
+    "redemptions_chf": 1795806,
+    "market_pnl_chf": 5737330,
+    "reported_closing_aum_chf": 241221313
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-09",
+    "opening_aum_chf": 241221313,
+    "subscriptions_chf": 8432689,
+    "redemptions_chf": 6698301,
+    "market_pnl_chf": 9769463,
+    "reported_closing_aum_chf": 252725164
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-10",
+    "opening_aum_chf": 252725164,
+    "subscriptions_chf": 4181192,
+    "redemptions_chf": 2520718,
+    "market_pnl_chf": -6469764,
+    "reported_closing_aum_chf": 247915874
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-11",
+    "opening_aum_chf": 247915874,
+    "subscriptions_chf": 10587756,
+    "redemptions_chf": 6202579,
+    "market_pnl_chf": -16957446,
+    "reported_closing_aum_chf": 235343605
+  },
+  {
+    "fund_id": "F10",
+    "fund_name": "Orchard Growth",
+    "month": "2025-12",
+    "opening_aum_chf": 235343605,
+    "subscriptions_chf": 5825180,
+    "redemptions_chf": 1933977,
+    "market_pnl_chf": 12943898,
+    "reported_closing_aum_chf": 252178706
+  }
+]

@@ -1,0 +1,341 @@
+{
+  "model": "qwen2.5:3b",
+  "temperature": 0,
+  "source": "SmartFund synthetic data",
+  "method": "Two cases per non-zero sign scenario. Both v3 prompts on each case. Call order alternates.",
+  "caution": "Guided supplies the required labels and AUM direction. PASS measures wording compliance only.",
+  "review": "Check both drivers, the net change, units and unsupported claims in each raw draft.",
+  "cases": [
+    {
+      "fund": "Cedar Real Estate",
+      "month": "2024-02",
+      "net_flows_chf": -2293526,
+      "market_pnl_chf": 4230558,
+      "aum_change_chf": 1937032,
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": -2293526, \"market_pnl_chf\": 4230558, \"change_in_aum_chf\": 1937032}",
+        "draft": "The change in assets under management increased by 193,703.2 CHF, reflecting positive market performance contributing to a gain of 423,055.8 CHF, despite investor flows outflowing by 2,293,526 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net outflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market gains\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      },
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net outflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -2293526, \"market_pnl_chf\": 4230558, \"change_in_aum_chf\": 1937032}",
+        "draft": "Assets rose as market gains outweighed net outflows from investors.",
+        "flags": [],
+        "status": "PASS",
+        "figures_flagged": false
+      }
+    },
+    {
+      "fund": "Jura Multi-Asset",
+      "month": "2024-02",
+      "net_flows_chf": 1662999,
+      "market_pnl_chf": -6255727,
+      "aum_change_chf": -4592728,
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net inflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 1662999, \"market_pnl_chf\": -6255727, \"change_in_aum_chf\": -4592728}",
+        "draft": "Assets fell due to larger market losses outweighing net outflows from investors.",
+        "flags": [
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Flow direction conflicts with the database."
+        ],
+        "status": "HOLD",
+        "figures_flagged": false
+      },
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": 1662999, \"market_pnl_chf\": -6255727, \"change_in_aum_chf\": -4592728}",
+        "draft": "The change in assets under management (AUM) of -459,272.8 CHF was influenced by investor flows outflow of 166,299.9 CHF and market performance loss of 625,572.7 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market losses\" exactly once and no conflicting label.",
+          "Flow direction conflicts with the database."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      }
+    },
+    {
+      "fund": "Alpine Equity",
+      "month": "2024-05",
+      "net_flows_chf": -6424899,
+      "market_pnl_chf": 4705781,
+      "aum_change_chf": -1719118,
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": -6424899, \"market_pnl_chf\": 4705781, \"change_in_aum_chf\": -1719118}",
+        "draft": "The change in assets under management decreased by 1.7 million Swiss Francs due to investor outflows and market performance losses.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net outflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market gains\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      },
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net outflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -6424899, \"market_pnl_chf\": 4705781, \"change_in_aum_chf\": -1719118}",
+        "draft": "Assets fell due to net outflows from investors and market gains, with the latter having a larger impact as they outweighed the negative effect of the former.",
+        "flags": [],
+        "status": "PASS",
+        "figures_flagged": false
+      }
+    },
+    {
+      "fund": "Lake Bonds",
+      "month": "2024-03",
+      "net_flows_chf": 5476071,
+      "market_pnl_chf": -1442033,
+      "aum_change_chf": 4034038,
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net inflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 5476071, \"market_pnl_chf\": -1442033, \"change_in_aum_chf\": 4034038}",
+        "draft": "Assets rose due to net inflows from investors outweighing market losses, resulting in a net gain of 4034038 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      },
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": 5476071, \"market_pnl_chf\": -1442033, \"change_in_aum_chf\": 4034038}",
+        "draft": "The change in assets under management, considering investor flows and market performance, was positive by 403,403.8 CHF. Investor flows contributed positively, while market performance had a slight negative impact of 144,203.3 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market losses\" exactly once and no conflicting label.",
+          "Expected one brief sentence."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      }
+    },
+    {
+      "fund": "Lake Bonds",
+      "month": "2025-06",
+      "net_flows_chf": 2823263,
+      "market_pnl_chf": 1803038,
+      "aum_change_chf": 4626301,
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": 2823263, \"market_pnl_chf\": 1803038, \"change_in_aum_chf\": 4626301}",
+        "draft": "The change in assets under management increased by 462,630 Swiss Francs due to positive market performance contributing 180,303 Swiss Francs and investor flows adding 282,326 Swiss Francs to the portfolio.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market gains\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      },
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net inflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 2823263, \"market_pnl_chf\": 1803038, \"change_in_aum_chf\": 4626301}",
+        "draft": "Assets under management rose due to net inflows from investors and market gains, with the combined effect of these two factors outweighing the slight decrease in assets under management.",
+        "flags": [],
+        "status": "PASS",
+        "figures_flagged": false
+      }
+    },
+    {
+      "fund": "Cedar Real Estate",
+      "month": "2025-12",
+      "net_flows_chf": 4921048,
+      "market_pnl_chf": -11795765,
+      "aum_change_chf": -6874717,
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net inflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 4921048, \"market_pnl_chf\": -11795765, \"change_in_aum_chf\": -6874717}",
+        "draft": "Assets fell due to larger market losses outweighing net outflows from investors.",
+        "flags": [
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Flow direction conflicts with the database."
+        ],
+        "status": "HOLD",
+        "figures_flagged": false
+      },
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": 4921048, \"market_pnl_chf\": -11795765, \"change_in_aum_chf\": -6874717}",
+        "draft": "The change in assets under management (AUM) of -687,471 CHF was influenced by investor outflows totaling 4,921,048 CHF, which outweighed the positive market performance gain of 1,179,576 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market losses\" exactly once and no conflicting label.",
+          "Flow direction conflicts with the database."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      }
+    },
+    {
+      "fund": "Cedar Real Estate",
+      "month": "2024-04",
+      "net_flows_chf": -3009979,
+      "market_pnl_chf": 9434507,
+      "aum_change_chf": 6424528,
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": -3009979, \"market_pnl_chf\": 9434507, \"change_in_aum_chf\": 6424528}",
+        "draft": "The change in assets under management increased by 642,452.8 CHF, reflecting positive market performance of 943,450.7 CHF and investor flows of -3,009,979 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net outflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market gains\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      },
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net outflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -3009979, \"market_pnl_chf\": 9434507, \"change_in_aum_chf\": 6424528}",
+        "draft": "Assets under management rose as market gains outweighed net outflows from investors.",
+        "flags": [],
+        "status": "PASS",
+        "figures_flagged": false
+      }
+    },
+    {
+      "fund": "Summit Small Cap",
+      "month": "2025-11",
+      "net_flows_chf": 1729005,
+      "market_pnl_chf": -585322,
+      "aum_change_chf": 1143683,
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net inflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 1729005, \"market_pnl_chf\": -585322, \"change_in_aum_chf\": 1143683}",
+        "draft": "Assets rose due to net inflows from investors outweighing market losses, resulting in a net gain of 114,368.3 CHF in assets under management.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      },
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": 1729005, \"market_pnl_chf\": -585322, \"change_in_aum_chf\": 1143683}",
+        "draft": "The change in assets under management increased by 114,368.3 CHF, reflecting positive market performance contributing to a positive PNL of -58,532.2 CHF and investor flows of 172,900.5 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market losses\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      }
+    },
+    {
+      "fund": "Glacier Income",
+      "month": "2025-01",
+      "net_flows_chf": -2905243,
+      "market_pnl_chf": 345348,
+      "aum_change_chf": -2559895,
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": -2905243, \"market_pnl_chf\": 345348, \"change_in_aum_chf\": -2559895}",
+        "draft": "The change in assets under management decreased by 255,989.50 CHF due to investor outflows of 2,905,243 CHF outweighing market performance gains of 345,348 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net outflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market gains\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      },
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net outflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -2905243, \"market_pnl_chf\": 345348, \"change_in_aum_chf\": -2559895}",
+        "draft": "Assets fell due to net outflows from investors and the market gains, leading to a combined effect of a decrease in assets under management.",
+        "flags": [],
+        "status": "PASS",
+        "figures_flagged": false
+      }
+    },
+    {
+      "fund": "Jura Multi-Asset",
+      "month": "2024-09",
+      "net_flows_chf": -3201246,
+      "market_pnl_chf": -594236,
+      "aum_change_chf": -3795482,
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net outflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -3201246, \"market_pnl_chf\": -594236, \"change_in_aum_chf\": -3795482}",
+        "draft": "Assets fell due to net outflows from investors and market losses, resulting in a combined effect of a decrease in assets under management.",
+        "flags": [],
+        "status": "PASS",
+        "figures_flagged": false
+      },
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": -3201246, \"market_pnl_chf\": -594236, \"change_in_aum_chf\": -3795482}",
+        "draft": "The change in assets under management was negatively impacted by investor outflows and poor market performance, resulting in a total decrease of -379,5482 CHF.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net outflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market losses\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      }
+    },
+    {
+      "fund": "Summit Small Cap",
+      "month": "2024-06",
+      "net_flows_chf": 1600595,
+      "market_pnl_chf": 2718764,
+      "aum_change_chf": 4319359,
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": 1600595, \"market_pnl_chf\": 2718764, \"change_in_aum_chf\": 4319359}",
+        "draft": "The change in assets under management increased by 431,935.9 CHF due to positive market performance contributing 2,718,764 CHF and investor flows adding 1,600,595 CHF to the portfolio.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market gains\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      },
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net inflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 1600595, \"market_pnl_chf\": 2718764, \"change_in_aum_chf\": 4319359}",
+        "draft": "Assets under management rose due to net inflows from investors and market gains, with the combined effect of these two factors resulting in a significant increase in total assets.",
+        "flags": [],
+        "status": "PASS",
+        "figures_flagged": false
+      }
+    },
+    {
+      "fund": "Orchard Growth",
+      "month": "2024-09",
+      "net_flows_chf": -5620963,
+      "market_pnl_chf": -1413839,
+      "aum_change_chf": -7034802,
+      "Guided": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net outflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -5620963, \"market_pnl_chf\": -1413839, \"change_in_aum_chf\": -7034802}",
+        "draft": "Assets fell due to net outflows from investors and market losses, with the combined effect being more significant than the market losses alone.",
+        "flags": [
+          "Expected the phrase \"market losses\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": false
+      },
+      "Basic": {
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\".\n{\"net_investor_flows_chf\": -5620963, \"market_pnl_chf\": -1413839, \"change_in_aum_chf\": -7034802}",
+        "draft": "The change in assets under management decreased by 703,480 Swiss Francs due to negative investor flows and market performance losses.",
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "Expected the phrase \"net outflows\" exactly once and no conflicting label.",
+          "Expected the phrase \"market losses\" exactly once and no conflicting label."
+        ],
+        "status": "HOLD",
+        "figures_flagged": true
+      }
+    }
+  ],
+  "summary": {
+    "complete_pairs": 12,
+    "incomplete_pairs": 0,
+    "Basic": {
+      "wording_passes": 0,
+      "wording_holds": 12,
+      "detected_figures": 12,
+      "errors": 0
+    },
+    "Guided": {
+      "wording_passes": 7,
+      "wording_holds": 5,
+      "detected_figures": 2,
+      "errors": 0
+    }
+  }
+}

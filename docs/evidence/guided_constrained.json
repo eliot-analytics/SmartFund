@@ -1,0 +1,315 @@
+{
+  "model": "qwen2.5:3b",
+  "temperature": 0,
+  "synthetic": true,
+  "method": "12 pairs, two per nonzero sign pattern, excluding the original cases. Fixed seed 20261218.",
+  "interpretation": "Constrained selects from Python-authored sentences. Match rates measure format compliance only. Review raw drafts for financial accuracy.",
+  "cases": [
+    {
+      "fund": "Jura Multi-Asset",
+      "fund_id": "F03",
+      "month": "2025-05",
+      "net_flows_chf": 1189658,
+      "market_pnl_chf": 5457092,
+      "aum_change_chf": 6646750,
+      "Guided": {
+        "draft": "Assets under management rose due to net inflows from investors and market gains, with the combined effect of these two factors totaling $6,646,750 CHF.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net inflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 1189658, \"market_pnl_chf\": 5457092, \"change_in_aum_chf\": 6646750}",
+        "wording_pass": false,
+        "pattern_match": false,
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      },
+      "Constrained": {
+        "draft": "Assets rose as a result of net inflows and market gains.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": 1189658, \"market_pnl_chf\": 5457092, \"change_in_aum_chf\": 6646750}, \"choices\": [\"Assets rose as a result of net inflows and market gains.\", \"Net inflows and market gains both increased assets.\", \"Assets rose due to net inflows and market gains.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      }
+    },
+    {
+      "fund": "Cedar Real Estate",
+      "fund_id": "F04",
+      "month": "2025-02",
+      "net_flows_chf": -5146499,
+      "market_pnl_chf": 21146757,
+      "aum_change_chf": 16000258,
+      "Constrained": {
+        "draft": "Assets rose as market gains outweighed net outflows.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": -5146499, \"market_pnl_chf\": 21146757, \"change_in_aum_chf\": 16000258}, \"choices\": [\"Market gains outweighed net outflows.\", \"Assets rose as market gains outweighed net outflows.\", \"Market gains more than offset net outflows.\", \"Net outflows partially offset market gains.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      },
+      "Guided": {
+        "draft": "Assets rose as market gains outweighed net outflows from investors.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net outflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -5146499, \"market_pnl_chf\": 21146757, \"change_in_aum_chf\": 16000258}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      }
+    },
+    {
+      "fund": "Glacier Income",
+      "fund_id": "F07",
+      "month": "2025-06",
+      "net_flows_chf": 2331727,
+      "market_pnl_chf": -933973,
+      "aum_change_chf": 1397754,
+      "Guided": {
+        "draft": "Assets rose due to net inflows from investors outweighing market losses, resulting in a net gain of 139,775 CHF under management.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net inflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 2331727, \"market_pnl_chf\": -933973, \"change_in_aum_chf\": 1397754}",
+        "wording_pass": false,
+        "pattern_match": false,
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      },
+      "Constrained": {
+        "draft": "Net inflows more than offset market losses.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": 2331727, \"market_pnl_chf\": -933973, \"change_in_aum_chf\": 1397754}, \"choices\": [\"Net inflows outweighed market losses.\", \"Assets rose as net inflows outweighed market losses.\", \"Net inflows more than offset market losses.\", \"Market losses partially offset net inflows.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      }
+    },
+    {
+      "fund": "Lake Bonds",
+      "fund_id": "F02",
+      "month": "2025-04",
+      "net_flows_chf": 514160,
+      "market_pnl_chf": -244203,
+      "aum_change_chf": 269957,
+      "Constrained": {
+        "draft": "Net inflows more than offset market losses.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": 514160, \"market_pnl_chf\": -244203, \"change_in_aum_chf\": 269957}, \"choices\": [\"Net inflows outweighed market losses.\", \"Assets rose as net inflows outweighed market losses.\", \"Net inflows more than offset market losses.\", \"Market losses partially offset net inflows.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      },
+      "Guided": {
+        "draft": "Assets rose as net inflows from investors outweighed market losses, leading to a gain of 269957 CHF in assets under management.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net inflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 514160, \"market_pnl_chf\": -244203, \"change_in_aum_chf\": 269957}",
+        "wording_pass": false,
+        "pattern_match": false,
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      }
+    },
+    {
+      "fund": "Alpine Equity",
+      "fund_id": "F01",
+      "month": "2025-05",
+      "net_flows_chf": -3592161,
+      "market_pnl_chf": 9235536,
+      "aum_change_chf": 5643375,
+      "Guided": {
+        "draft": "Assets under management rose as market gains outweighed net outflows from investors.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net outflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -3592161, \"market_pnl_chf\": 9235536, \"change_in_aum_chf\": 5643375}",
+        "wording_pass": true,
+        "pattern_match": false,
+        "flags": [
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      },
+      "Constrained": {
+        "draft": "Assets rose as market gains outweighed net outflows.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": -3592161, \"market_pnl_chf\": 9235536, \"change_in_aum_chf\": 5643375}, \"choices\": [\"Market gains outweighed net outflows.\", \"Assets rose as market gains outweighed net outflows.\", \"Market gains more than offset net outflows.\", \"Net outflows partially offset market gains.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      }
+    },
+    {
+      "fund": "Horizon Equity",
+      "fund_id": "F06",
+      "month": "2025-04",
+      "net_flows_chf": -8118313,
+      "market_pnl_chf": 5595636,
+      "aum_change_chf": -2522677,
+      "Constrained": {
+        "draft": "Net outflows more than offset market gains.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": -8118313, \"market_pnl_chf\": 5595636, \"change_in_aum_chf\": -2522677}, \"choices\": [\"Net outflows outweighed market gains.\", \"Assets fell as net outflows outweighed market gains.\", \"Net outflows more than offset market gains.\", \"Market gains partially offset net outflows.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      },
+      "Guided": {
+        "draft": "Assets fell due to net outflows from investors and market gains, with the latter having a larger impact as they outweighed the former.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net outflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -8118313, \"market_pnl_chf\": 5595636, \"change_in_aum_chf\": -2522677}",
+        "wording_pass": true,
+        "pattern_match": false,
+        "flags": [
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      }
+    },
+    {
+      "fund": "Alpine Equity",
+      "fund_id": "F01",
+      "month": "2024-06",
+      "net_flows_chf": -3849171,
+      "market_pnl_chf": -15358554,
+      "aum_change_chf": -19207725,
+      "Guided": {
+        "draft": "Assets fell due to net outflows from investors and market losses, with the combined effect being a decrease in assets under management.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net outflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -3849171, \"market_pnl_chf\": -15358554, \"change_in_aum_chf\": -19207725}",
+        "wording_pass": true,
+        "pattern_match": false,
+        "flags": [
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      },
+      "Constrained": {
+        "draft": "Assets fell as a result of net outflows and market losses.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": -3849171, \"market_pnl_chf\": -15358554, \"change_in_aum_chf\": -19207725}, \"choices\": [\"Assets fell as a result of net outflows and market losses.\", \"Net outflows and market losses both reduced assets.\", \"Assets fell due to net outflows and market losses.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      }
+    },
+    {
+      "fund": "Glacier Income",
+      "fund_id": "F07",
+      "month": "2024-04",
+      "net_flows_chf": -2297022,
+      "market_pnl_chf": -1747964,
+      "aum_change_chf": -4044986,
+      "Constrained": {
+        "draft": "Assets fell as a result of net outflows and market losses.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": -2297022, \"market_pnl_chf\": -1747964, \"change_in_aum_chf\": -4044986}, \"choices\": [\"Assets fell as a result of net outflows and market losses.\", \"Net outflows and market losses both reduced assets.\", \"Assets fell due to net outflows and market losses.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      },
+      "Guided": {
+        "draft": "Assets fell due to net outflows from investors and market losses, resulting in a combined effect of a decrease in assets under management.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net outflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -2297022, \"market_pnl_chf\": -1747964, \"change_in_aum_chf\": -4044986}",
+        "wording_pass": true,
+        "pattern_match": false,
+        "flags": [
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      }
+    },
+    {
+      "fund": "Jura Multi-Asset",
+      "fund_id": "F03",
+      "month": "2024-08",
+      "net_flows_chf": -5117259,
+      "market_pnl_chf": 1702025,
+      "aum_change_chf": -3415234,
+      "Guided": {
+        "draft": "Assets fell due to net outflows from investors and market gains, resulting in a combined effect of a decrease in assets under management.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net outflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": -5117259, \"market_pnl_chf\": 1702025, \"change_in_aum_chf\": -3415234}",
+        "wording_pass": true,
+        "pattern_match": false,
+        "flags": [
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      },
+      "Constrained": {
+        "draft": "Net outflows more than offset market gains.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": -5117259, \"market_pnl_chf\": 1702025, \"change_in_aum_chf\": -3415234}, \"choices\": [\"Net outflows outweighed market gains.\", \"Assets fell as net outflows outweighed market gains.\", \"Net outflows more than offset market gains.\", \"Market gains partially offset net outflows.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      }
+    },
+    {
+      "fund": "Orchard Growth",
+      "fund_id": "F10",
+      "month": "2024-06",
+      "net_flows_chf": 3423577,
+      "market_pnl_chf": 9451038,
+      "aum_change_chf": 12874615,
+      "Constrained": {
+        "draft": "Assets rose as a result of net inflows and market gains.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": 3423577, \"market_pnl_chf\": 9451038, \"change_in_aum_chf\": 12874615}, \"choices\": [\"Assets rose as a result of net inflows and market gains.\", \"Net inflows and market gains both increased assets.\", \"Assets rose due to net inflows and market gains.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      },
+      "Guided": {
+        "draft": "Assets under management rose due to net inflows from investors and market gains, with the combined effect of these two factors totaling $12,874,615 CHF.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets rose. Use the exact phrases \"net inflows\" and \"market gains\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 3423577, \"market_pnl_chf\": 9451038, \"change_in_aum_chf\": 12874615}",
+        "wording_pass": false,
+        "pattern_match": false,
+        "flags": [
+          "The model included figures. Python supplies all amounts and percentages.",
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      }
+    },
+    {
+      "fund": "Orchard Growth",
+      "fund_id": "F10",
+      "month": "2025-04",
+      "net_flows_chf": 2709507,
+      "market_pnl_chf": -10883470,
+      "aum_change_chf": -8173963,
+      "Guided": {
+        "draft": "Assets fell due to larger market losses outweighing net outflows from investors.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net inflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 2709507, \"market_pnl_chf\": -10883470, \"change_in_aum_chf\": -8173963}",
+        "wording_pass": false,
+        "pattern_match": false,
+        "flags": [
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Flow direction conflicts with the database.",
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      },
+      "Constrained": {
+        "draft": "Market losses outweighed net inflows.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": 2709507, \"market_pnl_chf\": -10883470, \"change_in_aum_chf\": -8173963}, \"choices\": [\"Market losses outweighed net inflows.\", \"Assets fell as market losses outweighed net inflows.\", \"Market losses more than offset net inflows.\", \"Net inflows partially offset market losses.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      }
+    },
+    {
+      "fund": "Horizon Equity",
+      "fund_id": "F06",
+      "month": "2025-07",
+      "net_flows_chf": 8497288,
+      "market_pnl_chf": -32849238,
+      "aum_change_chf": -24351950,
+      "Constrained": {
+        "draft": "Market losses outweighed net inflows.",
+        "prompt": "Select the clearest approved sentence for a monthly fund report. Copy one choice verbatim, without figures or extra claims. Return JSON with one string field \"sentence\".\n{\"facts\": {\"net_investor_flows_chf\": 8497288, \"market_pnl_chf\": -32849238, \"change_in_aum_chf\": -24351950}, \"choices\": [\"Market losses outweighed net inflows.\", \"Assets fell as market losses outweighed net inflows.\", \"Market losses more than offset net inflows.\", \"Net inflows partially offset market losses.\"]}",
+        "wording_pass": true,
+        "pattern_match": true,
+        "flags": []
+      },
+      "Guided": {
+        "draft": "Assets fell due to larger market losses outweighing net outflows from investors.",
+        "prompt": "Write one brief English sentence explaining the change in assets under management. Use only the supplied data. Mention both investor flows and market performance. Do not include numbers, dates, percentages, explanations of returns or investment advice. Respond as JSON with a single string field named \"sentence\". Assets fell. Use the exact phrases \"net inflows\" and \"market losses\" once each. If the effects oppose each other, lead with the larger absolute driver. If both act in the same direction, describe their combined effect. Do not infer causes, investor intentions or a return methodology.\n{\"net_investor_flows_chf\": 8497288, \"market_pnl_chf\": -32849238, \"change_in_aum_chf\": -24351950}",
+        "wording_pass": false,
+        "pattern_match": false,
+        "flags": [
+          "Expected the phrase \"net inflows\" exactly once and no conflicting label.",
+          "Flow direction conflicts with the database.",
+          "The sentence is outside the approved explanations. It needs review."
+        ]
+      }
+    }
+  ],
+  "complete_pairs": 12,
+  "summary": {
+    "Guided": {
+      "wording_pass": 6,
+      "pattern_match": 1
+    },
+    "Constrained": {
+      "wording_pass": 12,
+      "pattern_match": 12
+    }
+  },
+  "run_id": "20261218_174154_328871"
+}
